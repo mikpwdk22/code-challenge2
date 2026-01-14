@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["DOM", "DOM.Iterable", "ESNext"],
+    "jsx": "react-jsx",
+
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+
+    "types": ["react", "react-dom"],
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+}

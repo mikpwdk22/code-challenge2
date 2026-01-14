@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@layer components {
+  .card {
+    @apply p-6 rounded-2xl border border-white/10 bg-white/5 backdrop-blur
+           hover:border-white/20 transition;
+  }
+
+  .section-title {
+    @apply text-lg font-semibold flex items-center gap-2 mb-3;
+  }
+
+  .gradient-btn {
+    @apply px-4 py-2 bg-gradient-to-r from-violet-500 to-cyan-500
+           rounded-lg text-xs font-semibold flex items-center gap-2;
+  }
+
+  .bullet {
+    @apply w-1.5 h-1.5 rounded-full;
+  }
+
+  .main-grid {
+    @apply w-full max-w-4xl grid grid-cols-1 md:grid-cols-2 gap-4 auto-rows-[100px];
+  }
+
+  .card-violet { @apply hover:border-violet-500; }
+  .card-cyan { @apply hover:border-cyan-400; }
+  .card-green { @apply hover:border-green-400; }
+  .card-blue { @apply hover:border-blue-400; }
+}
