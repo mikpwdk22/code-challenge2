@@ -23,7 +23,6 @@ import {
 } from "./constants/data";
 
 import pp from "./assets/kirky.jpeg";
-import "./index.css";
 
 /* ---------------- animations ---------------- */
 
